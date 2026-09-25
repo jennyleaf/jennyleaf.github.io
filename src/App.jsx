@@ -5,7 +5,7 @@ import Misc from './pages/Misc';
 import About from './pages/About';
 
 export default function App() {
-  const [currentPage, setCurrentPage] = useState('home');
+  const [currentPage, setCurrentPage] = useState('about');
 
   return (
     <div className="min-h-screen bg-[#fff8fcff] text-neutral-900 font-sans selection:bg-neutral-200">
@@ -14,7 +14,7 @@ export default function App() {
         {/* Navigation Header */}
         <header className="mb-12">
           <button
-            onClick={() => setCurrentPage('home')}
+            onClick={() => setCurrentPage('about')}
             className="flex flex-col items-start gap-2 group cursor-pointer text-left"
           >
             {/* Logo Image */}
@@ -42,6 +42,14 @@ export default function App() {
           {/* Navigation Links */}
           <nav className="flex gap-6 mt-3 text-lg text-neutral-800">
             <button
+              onClick={() => setCurrentPage('about')}
+              className={`transition-colors hover:text-neutral-500 cursor-pointer ${
+                currentPage === 'about' ? 'font-semibold underline underline-offset-4' : ''
+              }`}
+            >
+              about me
+            </button>
+            <button
               onClick={() => setCurrentPage('graphics')}
               className={`transition-colors hover:text-neutral-500 cursor-pointer ${
                 currentPage === 'graphics' ? 'font-semibold underline underline-offset-4' : ''
@@ -56,14 +64,6 @@ export default function App() {
               }`}
             >
               misc.
-            </button>
-            <button
-              onClick={() => setCurrentPage('about')}
-              className={`transition-colors hover:text-neutral-500 cursor-pointer ${
-                currentPage === 'about' ? 'font-semibold underline underline-offset-4' : ''
-              }`}
-            >
-              about me
             </button>
           </nav>
         </header>
