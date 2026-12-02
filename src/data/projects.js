@@ -104,6 +104,14 @@ export const PROJECTS = [
     featured: false,
   },
   {
+    id: 'israel-land',
+    title: 'Israel’s next government will inherit seized land on four fronts',
+    publication: 'wapo',
+    image: '/images/gfx/israel-land.png',
+    url: 'https://www.washingtonpost.com/world/2026/12/02/israels-next-government-will-inherit-seized-land-four-fronts/', 
+    featured: false,
+  },
+  {
     id: 'morningside-pond',
     title: 'Morningside Park pond restoration initiative marks new chapter for former site of abandoned 1968 gym',
     publication: 'spectator',
